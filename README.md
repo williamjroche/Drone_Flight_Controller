@@ -10,7 +10,7 @@ This is an **ongoing project**, and the flight controller is still in developmen
 <p align='center'>
   <img width="1246" height="860" alt="image" src="https://github.com/user-attachments/assets/d9275311-3de6-4e06-878c-6dc8b3d2515a" />
   <img width="1125" height="778" alt="image" src="https://github.com/user-attachments/assets/1108e950-d9f3-4714-b3c8-3dc45fa82583" />
-  <img width="726" height="635" alt="image" src="https://github.com/user-attachments/assets/f20f063d-0704-4d51-9918-5f92395e4431" />
+  <img width="977" height="865" alt="image" src="https://github.com/user-attachments/assets/370a04c9-75e5-49e8-86e5-e4f9f0cea778" />
 </p>
 - Software:
   - Connects to the IMU and adjusts motor speed for flight stability
